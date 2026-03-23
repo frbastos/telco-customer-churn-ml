@@ -1,0 +1,23 @@
+artifact_path: /Users/frbastos/Documents/FIAP/Machile Learning/Fase 1/techchallenge-myversion/src/mlruns/1/models/m-e5bf7560b858402f94834de95f690176/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.0
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-e5bf7560b858402f94834de95f690176
+model_size_bytes: 2536
+model_uuid: m-e5bf7560b858402f94834de95f690176
+prompts: null
+run_id: 734d946ab6e14c729699f659a7f98df9
+utc_time_created: '2026-03-23 02:17:15.437740'
